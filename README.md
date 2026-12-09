@@ -124,6 +124,7 @@
 15. [Hired](https://hired.com/)
 16. [Cord](https://cord.co/)
 17. [Awesome Remote Jobs](https://github.com/lukasz-madon/awesome-remote-job)
+18. [CareerBoom](https://careerboom.ai)
     
 
 ## Problem Solving Platforms
